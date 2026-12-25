@@ -44,9 +44,9 @@ The IFC used for EPC includes spatial, translation, Born–Huang rotation and ze
 
 ![Bi2Pd fine EPC](bulk/05_fine_epc/normalized_DDM_vertex_intensity.png)
 
-粗图来自 k4/q4 费米壳层预览的 44 个 Kramers 对节点；细图来自共同 PT/TR 旋转规范下的 3952 个节点，保留全部组间散射及 18 个模式。两图均对自旋/模式平方和归并，使用原文件约定，不含 DOS 权重。每幅图独立归一化，不能通过颜色直接比较粗细耦合强度。
+粗图来自 k4/q4 费米壳层预览、已按 PT/TR 修复分组的 44 个 Kramers 对节点；细图来自共同 PT/TR 旋转规范下的 3952 个节点，保留全部组间散射及 18 个模式。两图均对自旋/模式平方和归并，使用原文件约定，不含 DOS 权重。每幅图独立归一化，不能通过颜色直接比较粗细耦合强度。
 
-The coarse figure uses 44 Kramers-pair nodes of the k4/q4 Fermi-shell preview; the fine figure uses 3952 nodes in the common rotated PT/TR frame, including all intergroup scattering and 18 modes. Spin/mode components are summed using each stored convention, without DOS weights. Independent normalization prevents absolute coarse/fine comparisons by color.
+The coarse figure uses the 44 PT/TR-repaired Kramers-pair nodes of the k4/q4 Fermi-shell preview; the fine figure uses 3952 nodes in the common rotated PT/TR frame, including all intergroup scattering and 18 modes. Spin/mode components are summed using each stored convention, without DOS weights. Independent normalization prevents absolute coarse/fine comparisons by color.
 
 细数据的全保留态对时间反演/互易性关联张量检查通过，相对残差约 3.58×10⁻⁵；空间协变检查范围为保存的 16 个有向散射、32 操作完整轨道，不是所有 k/q 块的空间群全检。不能把配对态全群检查说成所有细 g 的空间全检。
 
