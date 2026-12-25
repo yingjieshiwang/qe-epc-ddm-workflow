@@ -1,5 +1,7 @@
 # QE → EPC → DDM：从结构优化到超导配对对称性
 
+[Pb 与 Bi₂Pd 结果图集 / Pb and Bi₂Pd result figures](results/README.md)
+
 [English](README.en.md) · [中文版](README.zh-CN.md) · [从这里开始](docs/00-start-here.md) · [完整流程](docs/03-workflow.md)
 
 这个项目解释并整理一条研究流程：用 **Quantum ESPRESSO（QE）** 计算电子和声子，用 **Wannier90 / WannSymm** 建立保留对称性的电子模型，计算**电子–声子耦合（EPC）**，最后用**直接对角化方法（DDM）** 分解单重态、三重态和不可约表示。

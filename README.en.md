@@ -1,5 +1,7 @@
 # QE → EPC → DDM: from structural relaxation to pairing symmetry
 
+[Pb 与 Bi₂Pd 结果图集 / Pb and Bi₂Pd result figures](results/README.md)
+
 [中文](README.zh-CN.md) · [English](README.en.md) · [Start here](docs/00-start-here.md) · [Detailed workflow](docs/03-workflow.md)
 
 This repository explains a first-principles research workflow: **Quantum ESPRESSO** for electrons and phonons, **Wannier90 / WannSymm** for symmetry-aware electronic interpolation, **electron–phonon coupling (EPC)**, and the **direct diagonalization method (DDM)** for pairing strengths and irreducible representations.
