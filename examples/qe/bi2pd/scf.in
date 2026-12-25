@@ -1,0 +1,25 @@
+&control
+ calculation='scf',prefix='bi2pd',pseudo_dir='./pseudo',
+ outdir='./tmp',restart_mode='from_scratch',disk_io='low',verbosity='high',tprnfor=.true.,tstress=.true.,
+/
+&system
+ ibrav=6,A=3.3924929680223159,C=12.8805170550457522,nat=6,ntyp=2,ecutwfc=100,ecutrho=400,nbnd=160,
+ noncolin=.true.,lspinorb=.true.,vdw_corr='grimme-d3',dftd3_version=4,dftd3_threebody=.true.,
+ nosym=.false.,noinv=.false.,force_symmorphic=.false.,use_all_frac=.false.,occupations='smearing',smearing='mp',degauss=0.01,
+/
+&electrons
+ startingpot='atomic',startingwfc='atomic+random',
+ conv_thr=1.0d-12,diagonalization='david',mixing_beta=0.25,electron_maxstep=200,
+/
+ATOMIC_SPECIES
+Bi 208.9804 Bi_std.upf
+Pd 106.42 Pd_std.upf
+ATOMIC_POSITIONS crystal
+Bi 0.0000000000000000 0.0000000000000000 0.3628954986561947
+Bi 0.0000000000000000 0.0000000000000000 0.6371045013438045
+Bi 0.5000000000000054 0.5000000000000054 0.8628955191949874
+Bi 0.5000000000000054 0.5000000000000054 0.1371044808050131
+Pd 0.0000000000000000 0.0000000000000000 0.0000000000000000
+Pd 0.5000000000000054 0.5000000000000054 0.4999999999999944
+K_POINTS automatic
+24 24 16 0 0 0

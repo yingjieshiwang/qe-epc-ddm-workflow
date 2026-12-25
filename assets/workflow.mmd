@@ -1,0 +1,37 @@
+flowchart TD
+    CFG["配置与极简回归<br/>结构、赝势、SOC/D3、网格、版本哈希与 k+q 闭合"] --> RELAX["QE relax / vc-relax<br/>保留空间群；复核最终设置下力/应力"]
+    RELAX --> SCF["最终 SCF<br/>保存密度、波函数、空间群/TR 元数据"]
+    SCF --> N["均匀粗 k 的 NSCF + 独立 DFT 能带"]
+    SCF --> P0["ph.x 初始化一次<br/>直接从 SCF 接出"]
+    subgraph ELECTRON[电子支路]
+      N --> W["Wannier90<br/>逐 k 审计窗口带数和目标 SOC 子空间"]
+      W --> S["原子投影规范 + WannSymm<br/>保存完整 U(k)、H、空间/TR 表示"]
+      S --> EQ{"独立路径拟合与<br/>H 对称性/子空间验收"}
+    end
+    subgraph PHONON[声子支路]
+      P0 --> P1["D3 符号修正版 QE<br/>所有 q × irrep 分别提交；支持单节点"]
+      P1 --> P2["汇总 dyn / dvscf / phsave<br/>q2r / IFC；核对 q 星与表示覆盖"]
+      P2 --> PQ{"声学和规则、空间群<br/>声子稳定性验收"}
+    end
+    EQ -->|通过| C["作者派生的加速粗 EPC<br/>原生 direct-q；完整复数 Cartesian g"]
+    PQ -->|通过| C
+    C --> U["同一 U(k) 作用于 g 的两个电子端<br/>保留所有组间散射；粗 g 空间/TR/互易性检查"]
+    U --> MINI{"joint-WS 解析/实际数据<br/>极简验证"}
+    MINI -->|通过| F["保持对称性的 joint-WS + FFT 细 EPC<br/>真实晶格度量、边界权重、q 分块并行、缓存/接续"]
+    F --> G{"实际细 g 全态对检查<br/>空间群 / TR / 正反散射 / 单位 / q 映射"}
+    G -->|通过| FRAME["构建共同 PT/TR Kramers 规范<br/>同步旋转 g、波函数和 sewing"]
+    FRAME --> K["最新修正版加速 DDM<br/>Numba 构核与缓存；修正 scalar 单态；完整组间散射"]
+    K --> PROJ["先投影费米约束物理子空间<br/>单态 even / 三重态 odd；Arnoldi 求解"]
+    PROJ --> Q{"逐分量检查<br/>原始方程 / Fermi 反对称 / 宇称 / 原子自旋"}
+    Q -->|通过| REP["完整简并簇的 SVD / Hermitian 基<br/>全部空间操作闭合与 D4h / Oh 特征标分解"]
+    REP --> O["输出各表示 λ、简并度、比值与全部残差<br/>保存版本/网格/数据清单；Pb、Bi2Pd 回归与作者对照"]
+    EQ -. 未通过：重查窗口或网格 .-> W
+    PQ -. 未通过：定位并补算 .-> P1
+    G -. 未通过：只回查受影响上游 .-> C
+    Q -. 未通过：保留失败记录并回查规范/配对核 .-> FRAME
+    classDef fast fill:#ECF9F3,stroke:#53A486,color:#16324A;
+    classDef gate fill:#FFF6E7,stroke:#D7A653,color:#16324A;
+    classDef result fill:#EAF0FA,stroke:#6885B5,color:#16324A;
+    class P1,C,F,K,PROJ,REP fast;
+    class EQ,PQ,MINI,G,Q gate;
+    class O result;

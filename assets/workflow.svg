@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with matplotlib (http://matplotlib.org/) -->
+<svg height="1555.2pt" version="1.1" viewBox="0 0 1152 1555.2" width="1152pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1555.2 
+L 1152 1555.2 
+L 1152 0 
+L 0 0 
+z
+" style="fill:#f8fafc;"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path clip-path="url(#p528c398088)" d="M 576 187.157812 
+Q 576 193.679165 576 198.523466 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 192.923466 
+L 576 198.523466 
+L 573.2 192.923466 
+L 578.8 192.923466 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_3">
+    <path clip-path="url(#p528c398088)" d="M 576 269.237373 
+Q 576 276.119904 576 281.325384 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 275.725384 
+L 576 281.325384 
+L 573.2 275.725384 
+L 578.8 275.725384 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_4">
+    <path clip-path="url(#p528c398088)" d="M 309.6 381.6 
+Q 309.6 386.801367 309.6 390.325683 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 312.4 384.725683 
+L 309.6 390.325683 
+L 306.8 384.725683 
+L 312.4 384.725683 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_5">
+    <path clip-path="url(#p528c398088)" d="M 842.4 381.6 
+Q 842.4 386.801367 842.4 390.325683 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 845.2 384.725683 
+L 842.4 390.325683 
+L 839.6 384.725683 
+L 845.2 384.725683 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_6">
+    <path clip-path="url(#p528c398088)" d="M 309.6 461.482383 
+Q 309.6 469.440116 309.6 475.720799 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 312.4 470.120799 
+L 309.6 475.720799 
+L 306.8 470.120799 
+L 312.4 470.120799 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_7">
+    <path clip-path="url(#p528c398088)" d="M 309.6 553.639746 
+Q 309.6 562.320995 309.6 569.325192 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 312.4 563.725192 
+L 309.6 569.325192 
+L 306.8 563.725192 
+L 312.4 563.725192 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_8">
+    <path clip-path="url(#p528c398088)" d="M 309.6 647.239746 
+Q 309.6 655.920995 309.6 662.925192 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 312.4 657.325192 
+L 309.6 662.925192 
+L 306.8 657.325192 
+L 312.4 657.325192 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_9">
+    <path clip-path="url(#p528c398088)" d="M 842.4 461.482383 
+Q 842.4 469.440116 842.4 475.720799 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 845.2 470.120799 
+L 842.4 475.720799 
+L 839.6 470.120799 
+L 845.2 470.120799 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_10">
+    <path clip-path="url(#p528c398088)" d="M 842.4 553.639746 
+Q 842.4 562.320995 842.4 569.325192 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 845.2 563.725192 
+L 842.4 569.325192 
+L 839.6 563.725192 
+L 845.2 563.725192 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_11">
+    <path clip-path="url(#p528c398088)" d="M 842.4 647.239746 
+Q 842.4 655.920995 842.4 662.925192 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 845.2 657.325192 
+L 842.4 662.925192 
+L 839.6 657.325192 
+L 845.2 657.325192 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_12">
+    <path clip-path="url(#p528c398088)" d="M 576 756 
+Q 576 764.800049 576 771.923047 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 766.323047 
+L 576 771.923047 
+L 573.2 766.323047 
+L 578.8 766.323047 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_13">
+    <path clip-path="url(#p528c398088)" d="M 576 756 
+Q 576 764.800049 576 771.923047 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 766.323047 
+L 576 771.923047 
+L 573.2 766.323047 
+L 578.8 766.323047 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_14">
+    <path clip-path="url(#p528c398088)" d="M 576 860.357813 
+Q 576 866.879165 576 871.723466 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 866.123466 
+L 576 871.723466 
+L 573.2 866.123466 
+L 578.8 866.123466 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_15">
+    <path clip-path="url(#p528c398088)" d="M 576 962.597813 
+Q 576 969.119165 576 973.963466 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 968.363466 
+L 576 973.963466 
+L 573.2 968.363466 
+L 578.8 968.363466 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_16">
+    <path clip-path="url(#p528c398088)" d="M 576 1048.998779 
+Q 576 1056.601363 576 1062.526895 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 1056.926895 
+L 576 1062.526895 
+L 573.2 1056.926895 
+L 578.8 1056.926895 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_17">
+    <path clip-path="url(#p528c398088)" d="M 576 1155.558779 
+Q 576 1163.161363 576 1169.086895 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 1163.486895 
+L 576 1169.086895 
+L 573.2 1163.486895 
+L 578.8 1163.486895 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_18">
+    <path clip-path="url(#p528c398088)" d="M 576 1244.118779 
+Q 576 1251.721363 576 1257.646895 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 1252.046895 
+L 576 1257.646895 
+L 573.2 1252.046895 
+L 578.8 1252.046895 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_19">
+    <path clip-path="url(#p528c398088)" d="M 576 1347.082383 
+Q 576 1355.040116 576 1361.320799 
+" style="fill:none;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 578.8 1355.720799 
+L 576 1361.320799 
+L 573.2 1355.720799 
+L 578.8 1355.720799 
+z
+" style="fill:#647d91;stroke:#647d91;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_20">
+    <path clip-path="url(#p528c398088)" d="M 1094.4 816.48 
+Q 1073.00094 816.48 1053.278931 816.48 
+" style="fill:none;stroke:#b36454;stroke-linecap:round;stroke-width:1.5;"/>
+    <path clip-path="url(#p528c398088)" d="M 1058.878931 819.28 
+L 1053.278931 816.48 
+L 1058.878931 813.68 
+L 1058.878931 819.28 
+z
+" style="fill:#b36454;stroke:#b36454;stroke-linecap:round;stroke-width:1.5;"/>
+   </g>
+   <g id="line2d_1">
+    <path clip-path="url(#p528c398088)" d="M 576 347.04 
+L 576 381.6 
+L 309.6 381.6 
+L 309.6 396 
+" style="fill:none;stroke:#647d91;stroke-linecap:square;stroke-width:1.5;"/>
+   </g>
+   <g id="line2d_2">
+    <path clip-path="url(#p528c398088)" d="M 576 347.04 
+L 576 381.6 
+L 842.4 381.6 
+L 842.4 396 
+" style="fill:none;stroke:#647d91;stroke-linecap:square;stroke-width:1.5;"/>
+   </g>
+   <g id="line2d_3">
+    <path clip-path="url(#p528c398088)" d="M 309.6 734.4 
+L 309.6 756 
+L 576 756 
+L 576 777.6 
+" style="fill:none;stroke:#647d91;stroke-linecap:square;stroke-width:1.5;"/>
+   </g>
+   <g id="line2d_4">
+    <path clip-path="url(#p528c398088)" d="M 842.4 734.4 
+L 842.4 756 
+L 576 756 
+L 576 777.6 
+" style="fill:none;stroke:#647d91;stroke-linecap:square;stroke-width:1.5;"/>
+   </g>
+   <g id="line2d_5">
+    <path clip-path="url(#p528c398088)" d="M 1047.6 1012.32 
+L 1094.4 1012.32 
+L 1094.4 816.48 
+L 1047.6 816.48 
+" style="fill:none;stroke:#b36454;stroke-dasharray:5.55,2.4;stroke-dashoffset:0;stroke-width:1.5;"/>
+   </g>
+   <g id="patch_21">
+    <path clip-path="url(#p528c398088)" d="M 114.48 118.8 
+L 1037.52 118.8 
+Q 1047.6 118.8 1047.6 128.88 
+L 1047.6 172.08 
+Q 1047.6 182.16 1037.52 182.16 
+L 114.48 182.16 
+Q 104.4 182.16 104.4 172.08 
+L 104.4 128.88 
+Q 104.4 118.8 114.48 118.8 
+z
+" style="fill:#ffffff;stroke:#9db0c1;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_22">
+    <path clip-path="url(#p528c398088)" d="M 114.48 205.2 
+L 1037.52 205.2 
+Q 1047.6 205.2 1047.6 215.28 
+L 1047.6 254.16 
+Q 1047.6 264.24 1037.52 264.24 
+L 114.48 264.24 
+Q 104.4 264.24 104.4 254.16 
+L 104.4 215.28 
+Q 104.4 205.2 114.48 205.2 
+z
+" style="fill:#ffffff;stroke:#9db0c1;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_23">
+    <path clip-path="url(#p528c398088)" d="M 114.48 288 
+L 1037.52 288 
+Q 1047.6 288 1047.6 298.08 
+L 1047.6 336.96 
+Q 1047.6 347.04 1037.52 347.04 
+L 114.48 347.04 
+Q 104.4 347.04 104.4 336.96 
+L 104.4 298.08 
+Q 104.4 288 114.48 288 
+z
+" style="fill:#ffffff;stroke:#9db0c1;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_24">
+    <path clip-path="url(#p528c398088)" d="M 100.08 396 
+L 519.12 396 
+Q 529.2 396 529.2 406.08 
+L 529.2 446.4 
+Q 529.2 456.48 519.12 456.48 
+L 100.08 456.48 
+Q 90 456.48 90 446.4 
+L 90 406.08 
+Q 90 396 100.08 396 
+z
+" style="fill:#eff6ff;stroke:#7ca6d0;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_25">
+    <path clip-path="url(#p528c398088)" d="M 100.08 482.4 
+L 519.12 482.4 
+Q 529.2 482.4 529.2 492.48 
+L 529.2 538.56 
+Q 529.2 548.64 519.12 548.64 
+L 100.08 548.64 
+Q 90 548.64 90 538.56 
+L 90 492.48 
+Q 90 482.4 100.08 482.4 
+z
+" style="fill:#eff6ff;stroke:#7ca6d0;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_26">
+    <path clip-path="url(#p528c398088)" d="M 100.08 576 
+L 519.12 576 
+Q 529.2 576 529.2 586.08 
+L 529.2 632.16 
+Q 529.2 642.24 519.12 642.24 
+L 100.08 642.24 
+Q 90 642.24 90 632.16 
+L 90 586.08 
+Q 90 576 100.08 576 
+z
+" style="fill:#eff6ff;stroke:#7ca6d0;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_27">
+    <path clip-path="url(#p528c398088)" d="M 100.08 669.6 
+L 519.12 669.6 
+Q 529.2 669.6 529.2 679.68 
+L 529.2 724.32 
+Q 529.2 734.4 519.12 734.4 
+L 100.08 734.4 
+Q 90 734.4 90 724.32 
+L 90 679.68 
+Q 90 669.6 100.08 669.6 
+z
+" style="fill:#fff6e7;stroke:#d7a653;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_28">
+    <path clip-path="url(#p528c398088)" d="M 632.88 396 
+L 1051.92 396 
+Q 1062 396 1062 406.08 
+L 1062 446.4 
+Q 1062 456.48 1051.92 456.48 
+L 632.88 456.48 
+Q 622.8 456.48 622.8 446.4 
+L 622.8 406.08 
+Q 622.8 396 632.88 396 
+z
+" style="fill:#f2f6fc;stroke:#8c9bb5;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_29">
+    <path clip-path="url(#p528c398088)" d="M 632.88 482.4 
+L 1051.92 482.4 
+Q 1062 482.4 1062 492.48 
+L 1062 538.56 
+Q 1062 548.64 1051.92 548.64 
+L 632.88 548.64 
+Q 622.8 548.64 622.8 538.56 
+L 622.8 492.48 
+Q 622.8 482.4 632.88 482.4 
+z
+" style="fill:#ecf9f3;stroke:#53a486;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_30">
+    <path clip-path="url(#p528c398088)" d="M 632.88 576 
+L 1051.92 576 
+Q 1062 576 1062 586.08 
+L 1062 632.16 
+Q 1062 642.24 1051.92 642.24 
+L 632.88 642.24 
+Q 622.8 642.24 622.8 632.16 
+L 622.8 586.08 
+Q 622.8 576 632.88 576 
+z
+" style="fill:#f2f6fc;stroke:#8c9bb5;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_31">
+    <path clip-path="url(#p528c398088)" d="M 632.88 669.6 
+L 1051.92 669.6 
+Q 1062 669.6 1062 679.68 
+L 1062 724.32 
+Q 1062 734.4 1051.92 734.4 
+L 632.88 734.4 
+Q 622.8 734.4 622.8 724.32 
+L 622.8 679.68 
+Q 622.8 669.6 632.88 669.6 
+z
+" style="fill:#fff6e7;stroke:#d7a653;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_32">
+    <path clip-path="url(#p528c398088)" d="M 114.48 777.6 
+L 1037.52 777.6 
+Q 1047.6 777.6 1047.6 787.68 
+L 1047.6 845.28 
+Q 1047.6 855.36 1037.52 855.36 
+L 114.48 855.36 
+Q 104.4 855.36 104.4 845.28 
+L 104.4 787.68 
+Q 104.4 777.6 114.48 777.6 
+z
+" style="fill:#ecf9f3;stroke:#53a486;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_33">
+    <path clip-path="url(#p528c398088)" d="M 114.48 878.4 
+L 1037.52 878.4 
+Q 1047.6 878.4 1047.6 888.48 
+L 1047.6 947.52 
+Q 1047.6 957.6 1037.52 957.6 
+L 114.48 957.6 
+Q 104.4 957.6 104.4 947.52 
+L 104.4 888.48 
+Q 104.4 878.4 114.48 878.4 
+z
+" style="fill:#ecf9f3;stroke:#53a486;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_34">
+    <path clip-path="url(#p528c398088)" d="M 114.48 980.64 
+L 1037.52 980.64 
+Q 1047.6 980.64 1047.6 990.72 
+L 1047.6 1033.92 
+Q 1047.6 1044 1037.52 1044 
+L 114.48 1044 
+Q 104.4 1044 104.4 1033.92 
+L 104.4 990.72 
+Q 104.4 980.64 114.48 980.64 
+z
+" style="fill:#fff6e7;stroke:#d7a653;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_35">
+    <path clip-path="url(#p528c398088)" d="M 114.48 1069.2 
+L 1037.52 1069.2 
+Q 1047.6 1069.2 1047.6 1079.28 
+L 1047.6 1140.48 
+Q 1047.6 1150.56 1037.52 1150.56 
+L 114.48 1150.56 
+Q 104.4 1150.56 104.4 1140.48 
+L 104.4 1079.28 
+Q 104.4 1069.2 114.48 1069.2 
+z
+" style="fill:#ecf9f3;stroke:#53a486;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_36">
+    <path clip-path="url(#p528c398088)" d="M 114.48 1175.76 
+L 1037.52 1175.76 
+Q 1047.6 1175.76 1047.6 1185.84 
+L 1047.6 1229.04 
+Q 1047.6 1239.12 1037.52 1239.12 
+L 114.48 1239.12 
+Q 104.4 1239.12 104.4 1229.04 
+L 104.4 1185.84 
+Q 104.4 1175.76 114.48 1175.76 
+z
+" style="fill:#fff6e7;stroke:#d7a653;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_37">
+    <path clip-path="url(#p528c398088)" d="M 114.48 1264.32 
+L 1037.52 1264.32 
+Q 1047.6 1264.32 1047.6 1274.4 
+L 1047.6 1332 
+Q 1047.6 1342.08 1037.52 1342.08 
+L 114.48 1342.08 
+Q 104.4 1342.08 104.4 1332 
+L 104.4 1274.4 
+Q 104.4 1264.32 114.48 1264.32 
+z
+" style="fill:#ecf9f3;stroke:#53a486;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="patch_38">
+    <path clip-path="url(#p528c398088)" d="M 114.48 1368 
+L 1037.52 1368 
+Q 1047.6 1368 1047.6 1378.08 
+L 1047.6 1424.16 
+Q 1047.6 1434.24 1037.52 1434.24 
+L 114.48 1434.24 
+Q 104.4 1434.24 104.4 1424.16 
+L 104.4 1378.08 
+Q 104.4 1368 114.48 1368 
+z
+" style="fill:#eaf0fa;stroke:#6885b5;stroke-linejoin:miter;stroke-width:1.25;"/>
+   </g>
+   <g id="text_1">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:27px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 44.875547)" x="576" y="44.875547">QE → 电声耦合 → DDM</text>
+   </g>
+   <g id="text_2">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:15px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 73.970859)" x="576" y="73.970859">拟公开流程 v0.1 · 使用已验证的自研加速模块与上游软件补丁</text>
+   </g>
+   <g id="text_3">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 97.180078)" x="576" y="97.180078">当前适用范围：非磁、具有空间反演 P 和时间反演 T 的 SOC 体系</text>
+   </g>
+   <g id="text_4">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 141.481641)" x="576" y="141.481641">00  配置、版本固定与极简回归</text>
+   </g>
+   <g id="text_5">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 164.746506)" x="576" y="164.746506">结构 / 赝势 / SOC / D3 / 各级 k、q 网格；验证 k→k+q 闭合与软件哈希</text>
+   </g>
+   <g id="text_6">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 227.881641)" x="576" y="227.881641">01  QE relax / vc-relax：保留空间群</text>
+   </g>
+   <g id="text_7">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 248.021869)" x="576" y="248.021869">优化原子与晶格，复核最终 SOC / D3 设置下的力和应力</text>
+   </g>
+   <g id="text_8">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 310.681641)" x="576" y="310.681641">02  最终结构上的 SCF</text>
+   </g>
+   <g id="text_9">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 330.821869)" x="576" y="330.821869">保存收敛密度、波函数与对称性元数据；电子和声子共用结构及参数</text>
+   </g>
+   <g id="text_10">
+    <text style="fill:#326a9f;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 377.641641)" x="309.6" y="377.641641">电子支路</text>
+   </g>
+   <g id="text_11">
+    <text style="fill:#657696;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 377.641641)" x="842.4" y="377.641641">声子支路</text>
+   </g>
+   <g id="text_12">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 418.40625)" x="309.6" y="418.40625">03E-1  NSCF + 独立 DFT 能带</text>
+   </g>
+   <g id="text_13">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13.5px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 439.634573)" x="309.6" y="439.634573">均匀粗 k 网格与能带路径分别生成</text>
+   </g>
+   <g id="text_14">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 504.08625)" x="309.6" y="504.08625">03E-2  Wannier90 + 窗口审计</text>
+   </g>
+   <g id="text_15">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(198.214375 523.860509)">逐 k 核对候选带数、冻结带数和轨道数</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(233.855703 542.160447)">保持完整目标 SOC 子空间</text>
+   </g>
+   <g id="text_16">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 597.905)" x="309.6" y="597.905">03E-3  原子投影规范 + WannSymm</text>
+   </g>
+   <g id="text_17">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(206.474453 617.460509)">保存完整 U(k)、H 和空间 / TR 表示</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(225.1 635.760447)">保留对称化所需的实空间支撑</text>
+   </g>
+   <g id="text_18">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 309.6, 691.28625)" x="309.6" y="691.28625">03E-4  电子质量验收</text>
+   </g>
+   <g id="text_19">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(221.883516 710.038109)">独立路径 DFT / Wannier 误差</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(221.131953 728.338047)">H 的空间群 / TR 与子空间闭合</text>
+   </g>
+   <g id="text_20">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 418.71)" x="842.4" y="418.71">03P-1  ph.x 初始化一次</text>
+   </g>
+   <g id="text_21">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13.5px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 439.634573)" x="842.4" y="439.634573">从 SCF 接出；声子不依赖 NSCF</text>
+   </g>
+   <g id="text_22">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 504.39875)" x="842.4" y="504.39875">03P-2  q × 不可约表示并行 DFPT</text>
+   </g>
+   <g id="text_23">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(734.030781 524.1459)">每个 (q, irrep) 独立作业，支持单节点</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(773.494922 542.445837)">使用 D3 符号修正版 QE</text>
+   </g>
+   <g id="text_24">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 597.68625)" x="842.4" y="597.68625">03P-3  汇总并保留全部对称性</text>
+   </g>
+   <g id="text_25">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(742.465547 617.168517)">dyn / dvscf / phsave → q2r / IFC</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(749.894844 636.279939)">核对全部 q 星与不可约表示覆盖</text>
+   </g>
+   <g id="text_26">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:16px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 842.4, 691.28625)" x="842.4" y="691.28625">03P-4  声子质量验收</text>
+   </g>
+   <g id="text_27">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(757.652187 710.038109)">空间群 / 声学和规则 / 稳定性</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;" transform="translate(725.4 728.338047)">补算离网格点单独记录，不混入规则网格</text>
+   </g>
+   <g id="text_28">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 799.876406)" x="576" y="799.876406">04  作者派生的原生粗电声：加速 EPW / direct-q</text>
+   </g>
+   <g id="text_29">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(374.285156 826.550452)">用同一 U(k) 变换 g 的两个电子端；保存完整复数 Cartesian 导数</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(390.529531 847.230311)">保留全部能带组间散射；粗 g 的空间群 / TR / 正反散射检查</text>
+   </g>
+   <g id="text_30">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 900.643203)" x="576" y="900.643203">05  保持对称性的细电声：joint-WS + FFT</text>
+   </g>
+   <g id="text_31">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(371.379062 928.382367)">先通过解析与实际数据的极简验证，再按 q 分块并行、缓存和接续</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(356.571875 948.962258)">使用真实晶格度量与边界权重；H、g、波函数及 sewing 保持同一规范</text>
+   </g>
+   <g id="text_32">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1003.603203)" x="576" y="1003.603203">06  实际细 g 全量验收</text>
+   </g>
+   <g id="text_33">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13.5px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1026.439045)" x="576" y="1026.439045">全部保留态对：空间群协变 / TR / 正反散射；单位、q 映射与数据完整性</text>
+   </g>
+   <g id="text_34">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1091.161641)" x="576" y="1091.161641">07  统一 PT / TR 规范 + 最新修正版加速 DDM</text>
+   </g>
+   <g id="text_35">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(364.855937 1120.967256)">Numba 并行构核、缓存；保留所有组间散射，修正 scalar 单态投影</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(372.157812 1140.674881)">先进入满足费米约束的单 / 三重态子空间，再用 Arnoldi 求本征态</text>
+   </g>
+   <g id="text_36">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1198.441641)" x="576" y="1198.441641">08  逐分量物理验收</text>
+   </g>
+   <g id="text_37">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1221.433069)" x="576" y="1221.433069">原始配对方程 / Fermi 交换反对称 / 所需宇称 / 作者原子自旋约定</text>
+   </g>
+   <g id="text_38">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1286.281641)" x="576" y="1286.281641">09  完整简并子空间的对称性分解</text>
+   </g>
+   <g id="text_39">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(382.545156 1313.531256)">SVD 构造 Hermitian 基；全部空间操作闭合，再用特征标分解</text>
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:14px;font-style:normal;font-weight:normal;" transform="translate(417.032187 1333.238881)">目前实现 D4h / Oh；逐分量检查，简并簇整体分类</text>
+   </g>
+   <g id="text_40">
+    <text style="fill:#16324a;font-family:Microsoft YaHei;font-size:17px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1390.681641)" x="576" y="1390.681641">10  输出可复核结果与回归报告</text>
+   </g>
+   <g id="text_41">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13.5px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1415.436173)" x="576" y="1415.436173">各表示 λ、简并度、单 / 三重态比值、残差、网格及版本清单；Pb / Bi2Pd 对照</text>
+   </g>
+   <g id="text_42">
+    <text style="fill:#a15b4e;font-family:Microsoft YaHei;font-size:11.5px;font-style:normal;font-weight:normal;" transform="translate(1117.726992 953.21)rotate(-90)">失败：上游定位</text>
+   </g>
+   <g id="text_43">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1472.380078)" x="576" y="1472.380078">绿色：已有加速实现    橙色：验收关口；未通过时停止正式结果发布</text>
+   </g>
+   <g id="text_44">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:13px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1501.180078)" x="576" y="1501.180078">拟入库：驱动与补丁、配置示例、回归测试、模块接口和版本清单</text>
+   </g>
+   <g id="text_45">
+    <text style="fill:#52697d;font-family:Microsoft YaHei;font-size:12px;font-style:normal;font-weight:normal;text-anchor:middle;" transform="rotate(-0, 576, 1524.664688)" x="576" y="1524.664688">独立 slab 走完整 QE 分支；体相一致截取薄层作为单独的可选模型分支</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p528c398088">
+   <rect height="1555.2" width="1152" x="0" y="0"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,19 @@
+--- a/EPW/src/elphon_shuffle_wrap.f90
++++ b/EPW/src/elphon_shuffle_wrap.f90
+@@ -257,6 +257,16 @@
+     !
+     ! Regenerate qpoint list
+     !
++    ! NSCF nosym/noinv request a complete electronic grid; they must not
++    ! define the physical DFPT q-star inventory. Restore the same crystal
++    ! and nonmagnetic TR operators used below BEFORE generating that list.
++    IF (fixsym) THEN
++      CALL set_sym_bl()
++      CALL find_sym(nat, tau, ityp, .FALSE., m_loc)
++      CALL fix_sym(.FALSE.)
++      WRITE(stdout, '(5x,a,i4)') 'EPW_PH_SYMMETRY_BEFORE_QGRID nsym=', nsym
++    ENDIF
++    !
+     ALLOCATE(wqlist(nqc1 * nqc2 * nqc3), STAT = ierr)
+     IF (ierr /= 0) CALL errore('elphon_shuffle_wrap', 'Error allocating wqlist', 1)
+     wqlist(:) = zero

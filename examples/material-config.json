@@ -1,0 +1,17 @@
+{
+  "model": "Bi2Pd example; replace final structure and record your pseudopotential hashes",
+  "tools": {"pw": "$QE_BIN/pw.x", "ph": "$QE_BIN/ph.x", "q2r": "$QE_BIN/q2r.x", "matdyn": "$QE_BIN/matdyn.x"},
+  "meshes": {"scf_k": [24,24,16], "coarse_q": [4,4,4], "offset_scf": [0,0,0], "nscf_k": null, "fine_k": null, "fine_q": null},
+  "commands": {
+    "relax": {
+      "argv": ["mpirun","-np","40","$QE_BIN/pw.x","-in","relax.in"],
+      "cwd": "qe/bi2pd", "inputs": ["qe/bi2pd/relax.in"],
+      "outputs": ["qe/bi2pd/relax.log","qe/bi2pd/tmp/bi2pd.save/data-file-schema.xml"]
+    },
+    "scf": {
+      "argv": ["mpirun","-np","40","$QE_BIN/pw.x","-in","scf.in"],
+      "cwd": "qe/bi2pd", "inputs": ["qe/bi2pd/scf.in"],
+      "outputs": ["qe/bi2pd/scf.log","qe/bi2pd/tmp/bi2pd.save/data-file-schema.xml"]
+    }
+  }
+}

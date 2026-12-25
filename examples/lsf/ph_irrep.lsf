@@ -1,0 +1,15 @@
+#!/bin/bash
+#BSUB -J qe_ph_q_irrep
+#BSUB -q YOUR_QUEUE
+#BSUB -n 40
+#BSUB -R "span[hosts=1]"
+#BSUB -W 12:00
+#BSUB -o ph.%J.out
+#BSUB -e ph.%J.err
+set -euo pipefail
+: "${QE_BIN:?Set QE_BIN to a verified compatible QE installation}"
+: "${PH_WORKDIR:?Set PH_WORKDIR to this task's isolated writable directory}"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+cd "$PH_WORKDIR"
+mpirun -np "${LSB_DJOB_NUMPROC:-40}" "$QE_BIN/ph.x" -in ph_q_irrep.in > ph.out
+python verify_ph_task.py ph.out

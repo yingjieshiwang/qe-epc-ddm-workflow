@@ -1,0 +1,57 @@
+{
+  "qe/PHonon/PH/d3q_ddm.f90": {
+    "sha256": "4972aa92e5480b3f0819963284142429d133cf0ab8584f5d5d9cad9a2e7517d4",
+    "bytes": 3950,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/PHonon/PH/d2ionq_ddm_d3.f90": {
+    "sha256": "3736bad095379bc03cff4973d547841f1ab35983fb6e27875c2c3cf02eb7f0d1",
+    "bytes": 2089,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/PHonon/PH/dynmat0.f90": {
+    "sha256": "bd6a41bd63c674bc130fed92747db1dbb7128af0a122f59634af4a1950b594d4",
+    "bytes": 3273,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/PHonon/PH/phq_readin.f90": {
+    "sha256": "b48b27d391b7494d1ea0fc7108861f57c817f668ed761abd303434eac8a16851",
+    "bytes": 36085,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/PHonon/PH/Makefile": {
+    "sha256": "8a1308e4bb92d49d327af773535e5fd73b36b61e11297dad189f978887fdb0bf",
+    "bytes": 6318,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/PW/src/pw_restart_new.f90": {
+    "sha256": "a16d8760a070e6ed8df5caea47d02be42a51123abdebf0b8d5fc817aa0081dd7",
+    "bytes": 61441,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/install/makedeps.sh": {
+    "sha256": "31877074ea05968b87870eb8c16f1a6368c6203ea6c10306f9f5d4438b1e8cd1",
+    "bytes": 6524,
+    "snapshot": "actual deployed build source"
+  },
+  "qe/License": {
+    "sha256": "19404e184cf45ec991b54e1e6f05f847ad8f13fee2a51f3a2d9a960c8f7cb26b",
+    "bytes": 18349,
+    "snapshot": "actual deployed build source"
+  },
+  "epw/elphon_shuffle_wrap.f90": {
+    "sha256": "d7a8929b53319beb141f91c2505b97b12b8944dc5d426b65cead4b1362139c08",
+    "bytes": 49069,
+    "snapshot": "actual deployed build source"
+  },
+  "epw/epw_init.f90": {
+    "sha256": "0c3f94cd73b2265b2b60a476fd08b46eff60634d71413136c922daf3bea9fe84",
+    "bytes": 10750,
+    "snapshot": "actual deployed build source"
+  },
+  "epw/elphel2_shuffle.f90": {
+    "sha256": "6c34a51f760d305256cc95e226f0c4424f54b75ec4729c1f4e796e1fb82a6727",
+    "bytes": 39381,
+    "snapshot": "actual deployed build source"
+  }
+}

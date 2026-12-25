@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the original DDM paper, upstream software, and the exact repository version used."
+title: "QE–EPC–DDM workflow"
+type: software
+version: 0.1.0
+url: "https://github.com/yingjieshiwang/qe-epc-ddm-workflow"
+repository-code: "https://github.com/yingjieshiwang/qe-epc-ddm-workflow"
+license: GPL-2.0-or-later
+authors:
+  - name: "yingjieshiwang"
+references:
+  - type: article
+    title: "Original DDM method reference; consult the DOI for bibliographic metadata"
+    doi: "10.1103/PhysRevB.111.094523"

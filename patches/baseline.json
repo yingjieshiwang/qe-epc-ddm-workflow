@@ -1,0 +1,26 @@
+{
+  "commit": "bcbb9787c58f17a467653707917172ffc4053dd9",
+  "files": {
+    "PHonon/PH/dynmat0.f90": {
+      "url": "https://raw.githubusercontent.com/QEF/q-e/bcbb9787c58f17a467653707917172ffc4053dd9/PHonon/PH/dynmat0.f90",
+      "bytes": 3148
+    },
+    "PHonon/PH/phq_readin.f90": {
+      "url": "https://raw.githubusercontent.com/QEF/q-e/bcbb9787c58f17a467653707917172ffc4053dd9/PHonon/PH/phq_readin.f90",
+      "bytes": 36116
+    },
+    "PHonon/PH/Makefile": {
+      "url": "https://raw.githubusercontent.com/QEF/q-e/bcbb9787c58f17a467653707917172ffc4053dd9/PHonon/PH/Makefile",
+      "bytes": 6288
+    },
+    "PW/src/pw_restart_new.f90": {
+      "url": "https://raw.githubusercontent.com/QEF/q-e/bcbb9787c58f17a467653707917172ffc4053dd9/PW/src/pw_restart_new.f90",
+      "bytes": 60390
+    },
+    "install/makedeps.sh": {
+      "url": "https://raw.githubusercontent.com/QEF/q-e/bcbb9787c58f17a467653707917172ffc4053dd9/install/makedeps.sh",
+      "bytes": 6509
+    }
+  },
+  "patch_contains_added_sources": true
+}

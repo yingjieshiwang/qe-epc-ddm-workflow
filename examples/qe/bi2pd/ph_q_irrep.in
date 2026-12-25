@@ -1,0 +1,7 @@
+&inputph
+ prefix='bi2pd', outdir='./tmp', fildyn='bi2pd.dyn',
+ ldisp=.true., nq1=4, nq2=4, nq3=4, lqdir=.true.,
+ start_q=1, last_q=1, start_irr=1, last_irr=1,
+ tr2_ph=1.0d-14, alpha_mix(1)=0.2, nmix_ph=4, niter_ph=200,
+ recover=.false., epsil=.false., fildvscf='dvscf',
+/
